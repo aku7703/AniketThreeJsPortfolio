@@ -2,5 +2,5 @@
 [build]
   publish = "."
   command = ""
-  # Only rebuild when files in this folder change.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
+  # Skip only when two distinct commits can be compared and this site is unchanged.
+  ignore = 'test -n "$CACHED_COMMIT_REF" && test -n "$COMMIT_REF" && test "$CACHED_COMMIT_REF" != "$COMMIT_REF" && git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- ":(top)course-prep/prep"'
