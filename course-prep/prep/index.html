@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="noindex,nofollow" name="robots"/><title>Course prep / Study studio</title><link href="/theme.css" rel="stylesheet"/><link href="https://prep.aniketc.tech/" rel="canonical"/><style>
 *{box-sizing:border-box}body{margin:0}header{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:2}header a{text-decoration:none;font-size:14px}.hub{max-width:1060px;margin:auto;padding:62px 32px 80px}.hub h1{max-width:780px;font-size:clamp(36px,6vw,56px);margin:0 0 20px}.intro{color:#b0b0b0;max-width:690px;font-size:17px}.next-up{display:inline-flex;color:#00ff88;background:#00ff8812;border:1px solid #00ff8833;padding:7px 15px;border-radius:24px;font-size:13px;margin-bottom:24px}.course{margin-top:52px}.course h2{font-size:25px;margin:0 0 20px}.course h2 span{font-size:14px;font-weight:400;color:#b0b0b0;margin-left:12px}.prep-list{display:grid;gap:16px}.prep-card{background:#191919;border:1px solid #ffffff14;border-radius:14px;padding:24px;display:grid;grid-template-columns:150px minmax(0,1fr) auto;align-items:center;gap:24px;text-decoration:none;color:#fff;transition:border-color .2s}.prep-card:hover{border-color:#00ff8866}.prep-card time{color:#00ff88;font-size:14px}.prep-card h3{font-size:21px;margin:0 0 7px}.prep-card p{margin:0;color:#b0b0b0;font-size:14px;line-height:1.65}.open{color:#00ff88;font-weight:500;font-size:14px}.hub footer{margin-top:48px;padding-top:24px;border-top:1px solid #ffffff14;font-size:13px}.hub footer p{max-width:700px}@media(max-width:800px){.hub{padding:38px 22px 60px}.prep-card{grid-template-columns:1fr;padding:22px;gap:10px}.course h2 span{display:block;margin:5px 0 0}.course{margin-top:38px}.intro{font-size:16px}}@media(max-width:450px){header{padding:14px}header strong{font-size:17px}.hub{padding:32px 16px 50px}.hub h1{font-size:37px}.next-up{font-size:12px}.prep-card{padding:18px}}
+.retake-clip{margin:6px 0 8px}
+.retake-clip summary{cursor:pointer}
+.retake-clip summary:focus-visible{outline:2px solid #00ff88;outline-offset:3px}
+.retake-clip iframe{display:block;width:100%;max-width:560px;aspect-ratio:16/9;margin:8px 0;border:0}
 </style><style>.quiz-actions{display:flex;flex-direction:column;gap:12px}.quiz-actions a{color:#00ff88;font-size:14px;font-weight:500}.quiz5-card{color:white}</style><style>
 .video-card{align-items:start;scroll-margin-top:88px}
 .video-card:hover{border-color:#ffffff14}
@@ -29,43 +33,76 @@
   <time datetime="2026-12-17">Dec 17, 2026</time>
   <div>
     <h3>Quiz Retakes</h3>
-    <p>Video practice for six individual quiz questions. After watching, try a new example with different numbers.</p>
+    <p>Pick up to six individual questions. The higher score counts for each one. <a href="https://course.ccs.neu.edu/ds4400f26-higger/admin/syllabus.html#quiz-re-takes-per-question">Course retake rules</a></p>
     <ul class="video-links">
       <li>
-        <strong>Quiz 1, Q2 · Perceptron decision boundary</strong>
-        <p><a href="https://www.youtube.com/watch?v=C8Uns9HEVXI">Sebastian Raschka · The Perceptron Learning Rule</a></p>
-        <p>Watch the setup for the weighted sum, bias, and threshold. Then sketch where the score is zero and predict what multiplying every parameter by 2 or −1 does to the line and the class labels.</p>
-      </li>
-      <li>
-        <strong>Quiz 2, Q2 · Sample covariance and correlation</strong>
-        <p><a href="https://www.youtube.com/watch?v=qtaqvPAeEJY&amp;t=452s">StatQuest · Covariance, Clearly Explained</a></p>
-        <p>Start at 7:32 for the by-hand calculation. Add a point at the two sample means and track what happens to the sum of centered cross-products and to the divisor separately.</p>
-        <p><a href="https://www.khanacademy.org/math/ap-statistics/summarizing-quantitative-data-ap/v/sample-variance">Khan Academy · Sample variance</a></p>
-        <p>Use this if the n − 1 divisor feels rusty. Then explain why adding that point changes sample covariance even though its cross-product is zero.</p>
+        <strong>Quiz 8, Q1 · Lagrange multipliers in matrix form</strong>
+        <details class="retake-clip" data-video="hQ4UNu1P2kw" data-start="0" data-end="748">
+          <summary>Khan Academy · The Lagrangian · 0:00–12:28</summary>
+          <p>Set the partial derivatives with respect to both variables and the multiplier to zero.</p>
+          <p><a href="https://www.youtube.com/watch?v=hQ4UNu1P2kw&amp;t=0s">Open on YouTube at 0:00</a></p>
+        </details>
+        <details class="retake-clip" data-video="5gCx5YCmXbI" data-start="0" data-end="410">
+          <summary>Khan Academy · Lagrange multiplier example, part 2 · 0:00–6:50</summary>
+          <p>Follow how the gradient equations and the constraint are solved together.</p>
+          <p><a href="https://www.youtube.com/watch?v=5gCx5YCmXbI&amp;t=0s">Open on YouTube at 0:00</a></p>
+        </details>
+        <p><strong>Practice.</strong> For a new quadratic xᵀAx + bᵀx with a linear constraint, compute (A + Aᵀ)x + b. Write one equation per gradient component and include the original constraint before solving.</p>
       </li>
       <li>
         <strong>Quiz 3, Q2 · Feature scaling and k-nearest-neighbor regression</strong>
-        <p><a href="https://www.youtube.com/watch?v=HVXime0nQeI&amp;t=44s">StatQuest · K-nearest neighbors</a></p>
-        <p>0:44–2:44 for choosing neighbors by distance. Then do a regression example by averaging the selected neighbors’ numeric targets. Recompute distances after scaling and explain why an ordinal feature can keep its order.</p>
+        <details class="retake-clip" data-video="HVXime0nQeI" data-start="44" data-end="164">
+          <summary>StatQuest · K-nearest neighbors · 0:44–2:44</summary>
+          <p>Watch how distance determines the neighbors, then apply the same selection step to regression.</p>
+          <p><a href="https://www.youtube.com/watch?v=HVXime0nQeI&amp;t=44s">Open on YouTube at 0:44</a></p>
+        </details>
+        <details class="retake-clip" data-video="5S-Zfa-vOXs" data-start="0" data-end="120">
+          <summary>Khan Academy · Z-score introduction · 0:00–2:00</summary>
+          <p>Watch the first example for the idea of measuring distance from the mean in standard deviations.</p>
+          <p><a href="https://www.youtube.com/watch?v=5S-Zfa-vOXs&amp;t=0s">Open on YouTube at 0:00</a></p>
+        </details>
+        <p><strong>Practice.</strong> Keep the order for an ordinal feature such as serving size. Scale features so a large numeric range does not dominate distance. Find the k closest points after scaling and average their numeric target values.</p>
       </li>
       <li>
         <strong>Quiz 7, Q1 · Gini impurity and choosing a split</strong>
-        <p><a href="https://www.youtube.com/watch?v=_L39rN6gz7Y&amp;t=196s">StatQuest · Decision and Classification Trees</a></p>
-        <p>Watch 3:16–12:35 for Gini and numeric splits. Compute both child impurities, weight them by child size, and compare the impurity reduction for two thresholds.</p>
+        <details class="retake-clip" data-video="_L39rN6gz7Y" data-start="196" data-end="755">
+          <summary>StatQuest · Decision and Classification Trees · 3:16–12:35</summary>
+          <p>Compare candidate splits using Gini, then watch how thresholds work for a numeric feature at 9:15.</p>
+          <p><a href="https://www.youtube.com/watch?v=_L39rN6gz7Y&amp;t=196s">Open on YouTube at 3:16</a></p>
+        </details>
+        <p><strong>Practice.</strong> Calculate the impurity of both children, weight each by its share of samples, and choose the split with the lowest weighted child impurity.</p>
+      </li>
+      <li>
+        <strong>Quiz 1, Q2 · Perceptron decision boundary</strong>
+        <details class="retake-clip" data-video="efR1C6CvhmE" data-start="40" data-end="275">
+          <summary>StatQuest · Support Vector Machines, Part 1 · 0:40–4:35</summary>
+          <p>Focus on the separating line and its two sides. The margin is background for this question.</p>
+          <p><a href="https://www.youtube.com/watch?v=efR1C6CvhmE&amp;t=40s">Open on YouTube at 0:40</a></p>
+        </details>
+        <p><strong>Practice.</strong> Sketch the line wᵀx + b = 0 and label each side. Multiply both w and b by 2 and then by −1. Explain why both preserve the line and why the negative multiple reverses the labels away from it.</p>
+      </li>
+      <li>
+        <strong>Quiz 2, Q2 · Sample covariance and correlation</strong>
+        <details class="retake-clip" data-video="qtaqvPAeEJY" data-start="452" data-end="1020">
+          <summary>StatQuest · Covariance, Clearly Explained · 7:32–17:00</summary>
+          <p>Follow the by-hand calculation. At 16:45, use 4 − 1 as the denominator, as noted in the video correction.</p>
+          <p><a href="https://www.youtube.com/watch?v=qtaqvPAeEJY&amp;t=452s">Open on YouTube at 7:32</a></p>
+        </details>
+        <p><strong>Practice.</strong> Append a point at the two sample means. The means and centered cross-product sum stay fixed while the sample divisor increases from n − 1 to n.</p>
       </li>
       <li>
         <strong>Quiz 7, Q2 · Choosing ridge or lasso</strong>
-        <p><a href="https://www.youtube.com/watch?v=Xm2C_gTAl8c&amp;t=33s">StatQuest · Ridge vs Lasso Regression, Visualized</a></p>
-        <p>Watch 0:33–7:48 to compare shrinkage and sparsity. Then explain why ridge is a reasonable choice when several predictors carry overlapping signal.</p>
-        <p><a href="https://www.youtube.com/watch?v=fSytzGwwBVw&amp;t=320s">StatQuest · Cross Validation</a></p>
-        <p>Start at 5:20 for tuning parameters. Practice recovering the held-out MSE from a reported loss plus penalty, then compare models using held-out MSE.</p>
-      </li>
-      <li>
-        <strong>Quiz 8, Q1 · Lagrange multipliers in matrix form</strong>
-        <p><a href="https://www.khanacademy.org/math/multivariable-calculus/applications-of-multivariable-derivatives/lagrange-multipliers-and-constrained-optimization/v/the-lagrangian">Khan Academy · The Lagrangian</a></p>
-        <p>Watch how the constraint becomes an extra equation. Then write both gradient-component equations for a matrix quadratic with a linear constraint.</p>
-        <p><a href="https://www.khanacademy.org/math/multivariable-calculus/applications-of-multivariable-derivatives/lagrange-multipliers-and-constrained-optimization/v/lagrange-multiplier-example-part-2">Khan Academy · Lagrange multiplier example, part 2</a></p>
-        <p>Watch how the equations are solved together. Before solving a matrix-form problem, differentiate the quadratic and linear terms separately. For xᵀAx + bᵀx, use (A + Aᵀ)x + b.</p>
+        <details class="retake-clip" data-video="Xm2C_gTAl8c" data-start="33" data-end="468">
+          <summary>StatQuest · Ridge vs Lasso Regression, Visualized · 0:33–7:48</summary>
+          <p>Compare coefficient shrinkage and sparsity.</p>
+          <p><a href="https://www.youtube.com/watch?v=Xm2C_gTAl8c&amp;t=33s">Open on YouTube at 0:33</a></p>
+        </details>
+        <details class="retake-clip" data-video="fSytzGwwBVw" data-start="320" data-end="365">
+          <summary>StatQuest · Cross Validation · 5:20–6:05</summary>
+          <p>Focus on choosing a tuning parameter using held-out performance.</p>
+          <p><a href="https://www.youtube.com/watch?v=fSytzGwwBVw&amp;t=320s">Open on YouTube at 5:20</a></p>
+        </details>
+        <p><strong>Practice.</strong> Explain which penalty can zero out coefficients and which tends to distribute weight across correlated predictors. If a table gives held-out MSE plus a penalty, subtract the penalty before comparing validation errors.</p>
       </li>
     </ul>
   </div>
@@ -84,4 +121,17 @@
     </ul>
   </div>
 </article>
-<article class="prep-card quiz5-card"><time datetime="2026-11-16">Nov 16, 2026</time><div><h3>Quiz 6</h3><p>Two 40-minute practice exams covering Huffman coding, greedy algorithms, and correctness proofs.</p></div><div class="quiz-actions"><a class="open" href="/cs3000/practice/quiz-6/a.html">Practice A</a><a href="/cs3000/practice/quiz-6/a-key.html">Answer key A</a><a class="open" href="/cs3000/practice/quiz-6/b.html">Practice B</a><a href="/cs3000/practice/quiz-6/b-key.html">Answer key B</a></div></article><article class="prep-card quiz5-card"><time datetime="2026-11-02">Nov 2, 2026</time><div><h3>Quiz 5</h3><p>Dynamic programming: coin change, 0/1 knapsack, LCS and traceback. Edit distance (may not be on the quiz). 5 printable practice exams with keys.</p></div><div class="quiz-actions"><a class="open" href="https://cs3000.aniketc.tech/quiz-5/">Open studio</a><a href="https://cs3000.aniketc.tech/quiz-5/?mode=phone">Phone mode</a><a href="https://cs3000.aniketc.tech/quiz-5/full.html#lesson-0">Practice exams</a></div></article><a class="prep-card" href="https://cs3000.aniketc.tech/quiz-4/"><time datetime="2026-10-22">Oct 22, 2026</time><div><h3>Quiz 4</h3><p>Linked lists, chaining, open addressing and hashing; BST review is labeled provisional.</p></div><span class="open">Open studio</span></a></div></section><footer><p>Worked answers, math, interactive checks and notes are built into each studio. Notes and progress stay in the browser where you enter them. Use the same course domain to keep your saved work.</p><p>Original course files are linked from Canvas and the course website. These pages contain study explanations and practice, not official quiz questions.</p></footer></main></body></html>
+<article class="prep-card quiz5-card"><time datetime="2026-11-16">Nov 16, 2026</time><div><h3>Quiz 6</h3><p>Two 40-minute practice exams covering Huffman coding, greedy algorithms, and correctness proofs.</p></div><div class="quiz-actions"><a class="open" href="/cs3000/practice/quiz-6/a.html">Practice A</a><a href="/cs3000/practice/quiz-6/a-key.html">Answer key A</a><a class="open" href="/cs3000/practice/quiz-6/b.html">Practice B</a><a href="/cs3000/practice/quiz-6/b-key.html">Answer key B</a></div></article><article class="prep-card quiz5-card"><time datetime="2026-11-02">Nov 2, 2026</time><div><h3>Quiz 5</h3><p>Dynamic programming: coin change, 0/1 knapsack, LCS and traceback. Edit distance (may not be on the quiz). 5 printable practice exams with keys.</p></div><div class="quiz-actions"><a class="open" href="https://cs3000.aniketc.tech/quiz-5/">Open studio</a><a href="https://cs3000.aniketc.tech/quiz-5/?mode=phone">Phone mode</a><a href="https://cs3000.aniketc.tech/quiz-5/full.html#lesson-0">Practice exams</a></div></article><a class="prep-card" href="https://cs3000.aniketc.tech/quiz-4/"><time datetime="2026-10-22">Oct 22, 2026</time><div><h3>Quiz 4</h3><p>Linked lists, chaining, open addressing and hashing; BST review is labeled provisional.</p></div><span class="open">Open studio</span></a></div></section><footer><p>Worked answers, math, interactive checks and notes are built into each studio. Notes and progress stay in the browser where you enter them. Use the same course domain to keep your saved work.</p><p>Original course files are linked from Canvas and the course website. These pages contain study explanations and practice, not official quiz questions.</p></footer></main><script>
+  document.querySelectorAll(".retake-clip").forEach((clip) => {
+    clip.addEventListener("toggle", () => {
+      if (!clip.open || clip.querySelector("iframe")) return;
+
+      const { video, start, end } = clip.dataset;
+      const player = document.createElement("iframe");
+      player.title = clip.querySelector("summary").textContent;
+      player.src = `https://www.youtube-nocookie.com/embed/${video}?start=${start}&end=${end}`;
+      player.allowFullscreen = true;
+      clip.querySelector("p").after(player);
+    });
+  });
+</script></body></html>
